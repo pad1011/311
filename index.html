@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orange County 311</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <h1 class="header-title">Orange County 311</h1>
+            <a href="tel:+14078363111" class="phone-link" aria-label="Call Orange County 311">
+                <i class="fas fa-phone"></i>
+            </a>
+        </div>
+    </header>
+
+    <!-- RAI Section - Resident AI Chatbot -->
+    <section class="rai-section">
+        <div class="rai-container">
+            <div class="rai-header">
+                <i class="fas fa-robot rai-icon"></i>
+                <h2>RAI</h2>
+                <p class="rai-subtitle">Resident AI Chatbot</p>
+            </div>
+            <p class="rai-description">
+                Ask me anything about Orange County services, permits, utilities, and more!
+            </p>
+            <!-- CustomGPT Integration Container -->
+            <div id="customgpt-container" class="chatbot-container">
+                <!-- CustomGPT widget will be embedded here -->
+                <div class="chat-placeholder">
+                    <i class="fas fa-comments"></i>
+                    <p>Chat with RAI to get instant answers to your questions</p>
+                    <button class="start-chat-btn" onclick="startChat()">Start Chat</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <section class="services-section">
+            <h2>How Can We Help You?</h2>
+            <div class="services-grid">
+                <a href="#" class="service-card">
+                    <i class="fas fa-trash"></i>
+                    <span>Garbage & Recycling</span>
+                </a>
+                <a href="#" class="service-card">
+                    <i class="fas fa-road"></i>
+                    <span>Roads & Traffic</span>
+                </a>
+                <a href="#" class="service-card">
+                    <i class="fas fa-tint"></i>
+                    <span>Water & Utilities</span>
+                </a>
+                <a href="#" class="service-card">
+                    <i class="fas fa-tree"></i>
+                    <span>Parks & Recreation</span>
+                </a>
+                <a href="#" class="service-card">
+                    <i class="fas fa-file-alt"></i>
+                    <span>Permits & Licenses</span>
+                </a>
+                <a href="#" class="service-card">
+                    <i class="fas fa-balance-scale"></i>
+                    <span>Code Enforcement</span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 Orange County, Florida. All rights reserved.</p>
+        <p>
+            <a href="tel:+14078363111">
+                <i class="fas fa-phone"></i> (407) 836-3111
+            </a>
+        </p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
